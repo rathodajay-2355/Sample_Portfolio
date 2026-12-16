@@ -1,0 +1,283 @@
+
+/* Basic Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    background-color: #ffffff;
+    line-height: 1.7;
+}
+
+/* Header */
+.header {
+    background-color: #ffffff;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #222;
+}
+
+.logo span {
+    color: #1769d2;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 25px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #1769d2;
+}
+
+/* Page Heading */
+.page-heading {
+    background-color: #f5f8fc;
+    padding: 45px 10%;
+    display: flex;
+}
+
+.page-heading p {
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.page-heading h1 {
+    font-size: 38px;
+    color: #17243a;
+    margin-bottom: 12px;
+}
+
+.page-heading .subtitle {
+    font-size: 17px;
+    max-width: 750px;
+}
+
+.author {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+    color: #555;
+    font-size: 14px;
+}
+
+/* Main Container */
+.main-container {
+    display: grid;
+    grid-template-columns: 220px 1fr 230px;
+    gap: 35px;
+    max-width: 1250px;
+    margin: 40px auto;
+    padding: 0 20px;
+    align-items: start;
+}
+
+/* Left Sidebar */
+.left-sidebar {
+    position: sticky;
+    top: 20px;
+    border: 1px solid #eeeeee;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.left-sidebar h3 {
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.left-sidebar a {
+    display: block;
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+    padding: 8px 0;
+}
+
+.left-sidebar a:hover {
+    color: #1769d2;
+}
+
+/* Article */
+.article {
+    min-width: 0;
+}
+
+.article h2 {
+    font-size: 25px;
+    color: #17243a;
+    margin: 30px 0 15px;
+    scroll-margin-top: 20px;
+}
+
+.article p {
+    font-size: 16px;
+    margin-bottom: 18px;
+    color: #444;
+}
+
+.article img {
+    width: 100%;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.article .main-image {
+    height: 320px;
+    object-fit: cover;
+}
+
+.article ul {
+    padding-left: 25px;
+    margin-bottom: 20px;
+}
+
+.article li {
+    margin-bottom: 8px;
+}
+
+.article pre {
+    background-color: #202938;
+    color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    overflow-x: auto;
+    font-size: 14px;
+}
+
+/* Right Sidebar */
+.right-sidebar {
+    position: sticky;
+    top: 20px;
+}
+
+.sidebar-box {
+    border: 1px solid #eeeeee;
+    padding: 18px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.sidebar-box h3 {
+    margin-bottom: 15px;
+    font-size: 17px;
+}
+
+.sidebar-box a {
+    display: block;
+    text-decoration: none;
+    color: #1769d2;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.sidebar-box p {
+    font-size: 14px;
+}
+
+/* Author Box */
+.author-box {
+    background-color: #f5f8fc;
+    padding: 25px;
+    border-radius: 8px;
+    margin-top: 40px;
+}
+
+.author-box h3 {
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #17243a;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h2 {
+    margin-bottom: 10px;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+}
+
+.copyright {
+    border-top: 1px solid #555;
+    padding-top: 20px;
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+/* Tablet and Mobile Responsive */
+@media (max-width: 900px) {
+
+    .main-container {
+        grid-template-columns: 190px 1fr;
+    }
+
+    .right-sidebar {
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    .page-heading {
+        padding: 30px 20px;
+    }
+
+    .page-heading h1 {
+        font-size: 27px;
+    }
+
+    .main-container {
+        display: block;
+        margin: 25px auto;
+    }
+
+    .left-sidebar {
+        position: static;
+        margin-bottom: 30px;
+    }
+
+    .article .main-image {
+        height: 220px;
+    }
+}
