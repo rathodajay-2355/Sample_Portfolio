@@ -6,6 +6,7 @@
 }
 body{
    line-height: 1.8;
+   /* background-color: #0f172a; */
 }
 
 
@@ -15,7 +16,7 @@ header{
     align-items: center;
     text-decoration: none;
     padding: 20px;
-    background-color: rgb(245, 241, 241);
+    background-color: rgb(253, 248, 248);
     
 
 }
@@ -31,7 +32,7 @@ nav a{
 }
 
 .hero{
-    background-color: #d5d7dd;
+    background-color: #f6f6f9;
     text-align: center;
     padding: 80px 20px;
     line-height: 1.8;

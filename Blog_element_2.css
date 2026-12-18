@@ -50,9 +50,23 @@ nav a:hover {
 
 /* Page Heading */
 .page-heading {
+     
     background-color: #f5f8fc;
-    padding: 45px 10%;
+    padding: 45px 7%;
     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    border-bottom: 2px solid black;
+}
+
+.hero-image {
+    width: 50%;
+    max-width: 650px;
+    height: 430px;
+    object-fit: contain;
+    display: block;
+    flex-shrink: 1;
 }
 
 .page-heading p {
@@ -73,6 +87,7 @@ nav a:hover {
 
 .author {
     display: flex;
+    flex-direction: column;
     gap: 25px;
     flex-wrap: wrap;
     margin-top: 25px;
@@ -283,18 +298,19 @@ footer h2 {
 }
 
 
-.contact {
+.container {
   padding: 80px 20px;
   text-align: center;
+  border: 1px solid #eeeeee;
 }
 
-.contact h2 {
+.container h2 {
   font-size: 32px;
   color: #2456C4;
   margin-bottom: 12px;
 }
 
-.contact > .container > p {
+.container > p {
   color: #555;
   margin-bottom: 30px;
 }
@@ -322,8 +338,8 @@ footer h2 {
   font-size: 15px;
 }
 
-.contact-form input:focus,
-.contact-form textarea:focus {
+.container-form input:focus,
+.container-form textarea:focus {
   outline: none;
   border-color: #2456C4;
 }
